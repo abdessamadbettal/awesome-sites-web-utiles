@@ -51,6 +51,7 @@ Fini les sites qui imposent une inscription ou un abonnement. Retrouvez ici des 
 * **[Khatly.com](https://khatly.com/)** — Outil de **génération de typographie arabe** avec 28 styles authentiques, idéal pour le design de logos et l'art islamique.
 * **[Coolors](https://coolors.co/)** — Générateur de palettes de couleurs ultra-rapide.
 * **[SVG Repo](https://www.svgrepo.com/)** — Immense bibliothèque d'icônes SVG gratuites.
+* **[Kite](https://kite.new/)** — Outil de **design d'interfaces** où votre équipe et vos agents IA (Claude, ChatGPT, Cursor) travaillent sur le même canevas. Plan gratuit.
 
 ---
 
