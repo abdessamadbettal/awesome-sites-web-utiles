@@ -30,6 +30,7 @@ Fini les sites qui imposent une inscription ou un abonnement. Retrouvez ici des 
 * **[Codeshot.io](https://codeshot.io/)** — Générateur de **code en image**. Transformez vos snippets de code, logs ou sessions terminal en images haute résolution. Parfait pour les articles tech, sans watermark.
 * **[Slugme.io](https://slugme.io/)** — Générateur de **URL slugs SEO-friendly**. Transformez n'importe quel titre en URL propre, optimisée pour le référencement, instantanément dans votre navigateur. Pour la théorie derrière ces URLs, voir **[SEO de Zéro à Expert](https://github.com/abdessamadbettal/seo-de-zero-a-expert)**.
 * **[JSON Formatter](https://jsonformatter.org/)** — Formater, valider et embellir vos données JSON en toute sécurité.
+* **[BestJSON](https://bestjson.com/json-repair)** — Corriger du JSON malformé dans le navigateur et prévisualiser les modifications, gratuitement et sans inscription.
 * **[Transform.tools](https://transform.tools/)** — L'outil indispensable pour convertir divers formats de code.
 * **[Can I Use](https://caniuse.com/)** — Référence incontournable pour la compatibilité des navigateurs.
 
