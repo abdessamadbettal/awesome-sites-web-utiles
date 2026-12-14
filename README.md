@@ -60,6 +60,7 @@ Fini les sites qui imposent une inscription ou un abonnement. Retrouvez ici des 
 * **[Arabizi.io](https://arabizi.io/)** — Clavier arabe virtuel avec **transcription phonétique (Arabizi)** en temps réel. Parfait pour taper en arabe sans clavier physique.
 * **[WordCounter](https://wordcounter.net/)** — Compteur de mots et caractères instantané.
 * **[DeepL](https://www.deepl.com/translator)** — Le meilleur traducteur IA pour des textes naturels.
+* **[1000 Outils](https://1000-outils.fr/)** — Compteur de mots et de caractères, formateur JSON, calculateurs et convertisseurs gratuits, sans inscription.
 
 ---
 
