@@ -40,7 +40,6 @@ Fini les sites qui imposent une inscription ou un abonnement. Retrouvez ici des 
 
 * **[Cviya.com](https://cviya.com/)** — **Constructeur de CV AI** gratuit et optimisé pour les systèmes ATS. Créez un CV professionnel, sans filigrane, en quelques minutes.
 * **[CarteVisite.io](https://cartevisite.io/)** — **Générateur de cartes de visite** en ligne. Concevez des cartes recto-verso professionnelles, exportez en PNG HD gratuitement, sans inscription.
-* **[QrFast.io](https://qrfast.io/)** — **Générateur de QR code** rapide, privé et gratuit. Exportez en SVG ou PNG pour vos supports marketing.
 
 ---
 
