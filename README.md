@@ -58,6 +58,7 @@ Fini les sites qui imposent une inscription ou un abonnement. Retrouvez ici des 
 
 * **[Arabizi.io](https://arabizi.io/)** — Clavier arabe virtuel avec **transcription phonétique (Arabizi)** en temps réel. Parfait pour taper en arabe sans clavier physique.
 * **[WordCounter](https://wordcounter.net/)** — Compteur de mots et caractères instantané.
+* **[Sofia – Compteur Instagram](https://www.sofia-post.com/fr-FR/tools/character-counter/instagram)** — Vérifie la longueur d’une légende par rapport à la limite de 2 200 caractères, sans inscription.
 * **[DeepL](https://www.deepl.com/translator)** — Le meilleur traducteur IA pour des textes naturels.
 
 ---
