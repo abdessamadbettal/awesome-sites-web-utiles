@@ -67,6 +67,7 @@ Fini les sites qui imposent une inscription ou un abonnement. Retrouvez ici des 
 
 * **[ChatGPT](https://chat.openai.com/)** | **[Claude](https://claude.ai/)** | **[Perplexity](https://www.perplexity.ai/)**
 * **[v0.dev](https://v0.dev/)** — Génération d'interfaces UI via prompt.
+* **[9RouterX](https://github.com/yanstd888/9routerx)** — Passerelle LLM auto-hébergée en un seul binaire Go (MIT) : Claude Code, Codex, Cursor et Cline routés vers 416 entrées de fournisseurs, dont 248 modèles gratuits catalogués (24 sans clé), avec bascule automatique et budgets par clé.
 * **[NotebookLM](https://notebooklm.google.com/)** — Analyse intelligente de documents.
 
 ---
