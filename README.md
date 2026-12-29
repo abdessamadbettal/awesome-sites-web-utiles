@@ -49,6 +49,7 @@ Fini les sites qui imposent une inscription ou un abonnement. Retrouvez ici des 
 * **[Arabify.io](https://arabify.io/)** — Studio de **calligraphie arabe** en ligne. Créez des logos, typographies et animations élégantes avec support complet des diacritiques (Harakat).
 * **[Khatly.com](https://khatly.com/)** — Outil de **génération de typographie arabe** avec 28 styles authentiques, idéal pour le design de logos et l'art islamique.
 * **[Coolors](https://coolors.co/)** — Générateur de palettes de couleurs ultra-rapide.
+* **[LobbyClip](https://www.lobbyclip.com/)** — Mise en page de deux photos et export PNG gratuits, sans inscription ; la generation video est une fonction payante distincte.
 * **[SVG Repo](https://www.svgrepo.com/)** — Immense bibliothèque d'icônes SVG gratuites.
 
 ---
