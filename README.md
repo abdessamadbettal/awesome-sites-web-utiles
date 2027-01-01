@@ -82,9 +82,9 @@ Fini les sites qui imposent une inscription ou un abonnement. Retrouvez ici des 
 ---
 
 ## 🎮 Jeux
-*Des jeux à lancer dans le navigateur.*
+*Des jeux à télécharger ou à jouer en ligne.*
 
-* **[Keypad Era](https://xianliflc.github.io/java_port_games/index.fr.html)** — Portages **non officiels** d'anciens jeux Java pour téléphone, avec remaster HD et corrections. Gratuit, sans inscription, dans le navigateur.
+* **[Keypad Era](https://xianliflc.github.io/java_port_games/index.fr.html)** — Portages **non officiels** d'anciens jeux Java pour téléphone, avec remaster HD et corrections. Multiplateforme : à télécharger ou à jouer en ligne. Gratuit, sans inscription.
 
 ---
 
