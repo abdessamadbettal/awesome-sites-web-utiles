@@ -18,6 +18,7 @@ Fini les sites qui imposent une inscription ou un abonnement. Retrouvez ici des 
   - [✍️ Rédaction \& Typographie](#️-rédaction--typographie)
   - [🤖 Intelligence Artificielle](#-intelligence-artificielle)
   - [🔍 SEO \& Analyse](#-seo--analyse)
+  - [🎮 Jeux](#-jeux)
   - [🔗 Voir aussi](#-voir-aussi)
   - [🤝 Contribution](#-contribution)
   - [📄 Licence](#-licence)
@@ -77,6 +78,13 @@ Fini les sites qui imposent une inscription ou un abonnement. Retrouvez ici des 
 * **[Google Search Console](https://search.google.com/search-console/)**
 * **[PageSpeed Insights](https://pagespeed.web.dev/)** — Optimisation des performances web.
 * **[Meta Tags](https://metatags.io/)** — Générateur de previews pour réseaux sociaux (Open Graph).
+
+---
+
+## 🎮 Jeux
+*Des jeux à lancer dans le navigateur.*
+
+* **[Keypad Era](https://xianliflc.github.io/java_port_games/index.fr.html)** — Portages **non officiels** d'anciens jeux Java pour téléphone, avec remaster HD et corrections. Gratuit, sans inscription, dans le navigateur.
 
 ---
 
