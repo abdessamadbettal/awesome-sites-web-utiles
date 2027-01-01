@@ -32,6 +32,7 @@ Fini les sites qui imposent une inscription ou un abonnement. Retrouvez ici des 
 * **[JSON Formatter](https://jsonformatter.org/)** — Formater, valider et embellir vos données JSON en toute sécurité.
 * **[Transform.tools](https://transform.tools/)** — L'outil indispensable pour convertir divers formats de code.
 * **[Can I Use](https://caniuse.com/)** — Référence incontournable pour la compatibilité des navigateurs.
+* **[FreeKitHub](https://freekithub.com/fr/)** — Suite de **81 outils en ligne gratuits** 100 % locaux dans le navigateur (JSON, QR, diff, couleurs, PDF, images, réseau, mots de passe), sans inscription ni envoi de fichiers, disponible en 18 langues dont le français.
 
 ---
 
